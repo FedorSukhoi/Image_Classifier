@@ -1,0 +1,1 @@
+{"epoch": 1, "train_loss": 0.0875141561469611, "valid_loss": 0.025357411243021488, "metric_value": 1.0, "learning_rate": 0.0004189616045597347, "model_architecture": "resnet18d.ra2_in1k"}
