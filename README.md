@@ -142,3 +142,8 @@ This work is adapted from the tutorial by Christian Mills:
 https://christianjmills.com/posts/pytorch-train-image-classifier-timm-hf-tutorial/
 
 The gesture images originate from the HaGRID dataset, and the project makes extensive use of the excellent `timm` model library for transfer learning.
+
+
+# Part 2. Training models with Keras
+
+The model building is in progress
